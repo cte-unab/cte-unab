@@ -1,16 +1,20 @@
-## Hi there 👋
+# Welcome to the Energy Transformation Center (CTE-UNAB)!
 
-<!--
-**cte-unab/cte-unab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+![CTE-UNAB Logo](https://path-to-your-logo.svg)
 
-Here are some ideas to get you started:
+## Mission
+Our mission is to innovate and advance energy technologies, focusing on transforming energy systems to be more sustainable and efficient.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Research Lines
+- **Power Electronics**: Developing advanced power systems and components.
+- **Smart Grids**: Implementing intelligent technologies for a more resilient energy infrastructure.
+- **Energy Storage**: Exploring innovative solutions for energy storage systems.
+- **Artificial Intelligence**: Leveraging AI to optimize energy management and technological integration.
+
+## Organizational Structure
+- **Director**: [Director Name]
+- **Research Team**: Focused on various energy technology projects.
+- **Administration**: Overseeing center operations and resources.
+
+## Contact Us
+For more information, reach out to us or visit our official website.
